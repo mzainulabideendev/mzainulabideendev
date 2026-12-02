@@ -150,21 +150,21 @@ text{text-rendering:geometricPrecision}
 <text class="mb" x="714.49" y="379" font-size="13" fill="#e8eaf6">22<animate attributeName="x" values="624;624;714.49" keyTimes="0;0.4565;1" dur="1.84s" begin="0s" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1" fill="freeze"/></text>
 </g>
 <g class="slideL" style="animation-delay:0.8s">
-<text class="b" x="444" y="431" font-size="13" fill="#e8eaf6">Querly</text>
-<text class="m" x="444" y="448" font-size="10" fill="#8b90aa">Python</text>
+<text class="b" x="444" y="431" font-size="13" fill="#e8eaf6">Aegis-Crypt</text>
+<text class="m" x="444" y="448" font-size="10" fill="#8b90aa">Rust</text>
 <rect x="614" y="418" width="218" height="20" rx="10" fill="#fff" fill-opacity=".05"/>
-<rect x="614" y="418" width="4.11" height="20" rx="10" fill="#22d3ee" fill-opacity=".92"><animate attributeName="width" values="0;0;4.11" keyTimes="0;0.4898;1" dur="1.96s" begin="0s" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1" fill="freeze"/></rect>
-<text class="mb" x="628.11" y="433" font-size="13" fill="#e8eaf6">1<animate attributeName="x" values="624;624;628.11" keyTimes="0;0.4898;1" dur="1.96s" begin="0s" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1" fill="freeze"/></text>
+<rect x="614" y="418" width="32.91" height="20" rx="10" fill="#22d3ee" fill-opacity=".92"><animate attributeName="width" values="0;0;32.91" keyTimes="0;0.4898;1" dur="1.96s" begin="0s" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1" fill="freeze"/></rect>
+<text class="mb" x="656.91" y="433" font-size="13" fill="#e8eaf6">8<animate attributeName="x" values="624;624;656.91" keyTimes="0;0.4898;1" dur="1.96s" begin="0s" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1" fill="freeze"/></text>
 </g>
 <g class="slideL" style="animation-delay:0.9s">
-<text class="b" x="444" y="485" font-size="13" fill="#e8eaf6">Retro-TV</text>
-<text class="m" x="444" y="502" font-size="10" fill="#8b90aa">Dart</text>
+<text class="b" x="444" y="485" font-size="13" fill="#e8eaf6">Querly</text>
+<text class="m" x="444" y="502" font-size="10" fill="#8b90aa">Python</text>
 <rect x="614" y="472" width="218" height="20" rx="10" fill="#fff" fill-opacity=".05"/>
 <rect x="614" y="472" width="4.11" height="20" rx="10" fill="#22d3ee" fill-opacity=".92"><animate attributeName="width" values="0;0;4.11" keyTimes="0;0.5192;1" dur="2.08s" begin="0s" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1" fill="freeze"/></rect>
 <text class="mb" x="628.11" y="487" font-size="13" fill="#e8eaf6">1<animate attributeName="x" values="624;624;628.11" keyTimes="0;0.5192;1" dur="2.08s" begin="0s" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1" fill="freeze"/></text>
 </g>
 <g class="slideL" style="animation-delay:1s">
-<text class="b" x="444" y="539" font-size="13" fill="#e8eaf6">One_Post</text>
+<text class="b" x="444" y="539" font-size="13" fill="#e8eaf6">Retro-TV</text>
 <text class="m" x="444" y="556" font-size="10" fill="#8b90aa">Dart</text>
 <rect x="614" y="526" width="218" height="20" rx="10" fill="#fff" fill-opacity=".05"/>
 <rect x="614" y="526" width="4.11" height="20" rx="10" fill="#22d3ee" fill-opacity=".92"><animate attributeName="width" values="0;0;4.11" keyTimes="0;0.5455;1" dur="2.2s" begin="0s" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1" fill="freeze"/></rect>
