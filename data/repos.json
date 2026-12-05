@@ -6,16 +6,16 @@
     "desc": "Turn rough prompts into professional, review-ready instructions for AI coding agents — without leaving VS Code."
   },
   {
+    "name": "Aegis-Crypt",
+    "stars": 47,
+    "lang": "Rust",
+    "desc": "AegisCrypt — An open-source universal encryption platform for protecting files, folders, messages, databases, and applic"
+  },
+  {
     "name": "Universal-AI-Game-Studio",
     "stars": 46,
     "lang": "Python",
     "desc": "Universal AI Game Studio helps an AI coding agent work like a small game team: understand a game's requirements, inspect"
-  },
-  {
-    "name": "Aegis-Crypt",
-    "stars": 39,
-    "lang": "Rust",
-    "desc": "AegisCrypt — An open-source universal encryption platform for protecting files, folders, messages, databases, and applic"
   },
   {
     "name": "GitHub-Streak-Card",
