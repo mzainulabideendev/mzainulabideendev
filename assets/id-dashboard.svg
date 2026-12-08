@@ -139,8 +139,8 @@ text{text-rendering:geometricPrecision}
 <text class="b" x="444" y="323" font-size="13" fill="#e8eaf6">Aegis-Crypt</text>
 <text class="m" x="444" y="340" font-size="10" fill="#8b90aa">Rust</text>
 <rect x="614" y="310" width="218" height="20" rx="10" fill="#fff" fill-opacity=".05"/>
-<rect x="614" y="310" width="197.43" height="20" rx="10" fill="#22d3ee" fill-opacity=".92"><animate attributeName="width" values="0;0;197.43" keyTimes="0;0.4186;1" dur="1.72s" begin="0s" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1" fill="freeze"/></rect>
-<text class="mb" x="821.43" y="325" font-size="13" fill="#e8eaf6">48<animate attributeName="x" values="624;624;821.43" keyTimes="0;0.4186;1" dur="1.72s" begin="0s" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1" fill="freeze"/></text>
+<rect x="614" y="310" width="213.89" height="20" rx="10" fill="#22d3ee" fill-opacity=".92"><animate attributeName="width" values="0;0;213.89" keyTimes="0;0.4186;1" dur="1.72s" begin="0s" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1" fill="freeze"/></rect>
+<text class="mb" x="837.89" y="325" font-size="13" fill="#e8eaf6">52<animate attributeName="x" values="624;624;837.89" keyTimes="0;0.4186;1" dur="1.72s" begin="0s" calcMode="spline" keySplines="0 0 1 1;.2 .8 .2 1" fill="freeze"/></text>
 </g>
 <g class="slideL" style="animation-delay:0.7s">
 <text class="b" x="444" y="377" font-size="13" fill="#e8eaf6">Universal-AI-Game-St…</text>
