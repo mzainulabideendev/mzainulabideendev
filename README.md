@@ -19,8 +19,8 @@
 | [**Aegis-Crypt**](https://github.com/mzainulabideendev/Aegis-Crypt) | AegisCrypt — An open-source universal encryption platform for protecting files, folders, messages, databases, and applic | Rust | 52 |
 | [**Universal-AI-Game-Studio**](https://github.com/mzainulabideendev/Universal-AI-Game-Studio) | Universal AI Game Studio helps an AI coding agent work like a small game team: understand a game's requirements, inspect | Python | 46 |
 | [**GitHub-Streak-Card**](https://github.com/mzainulabideendev/GitHub-Streak-Card) | 🔥 GitHub Streak Card – Track your coding journey in style! A powerful tool to showcase your GitHub streaks, contributio | TypeScript | 22 |
+| [**Retro-TV**](https://github.com/mzainulabideendev/Retro-TV) | Watch Classic Television — a nostalgic, CRT-styled Flutter app that brings back the feeling of tuning in to an old telev | JavaScript | 1 |
 | [**Querly**](https://github.com/mzainulabideendev/Querly) | Querly is a universal database query language designed to simplify database interactions. It aims to provide a unified s | Python | 1 |
-| [**Retro-TV**](https://github.com/mzainulabideendev/Retro-TV) | Watch Classic Television — a nostalgic, CRT-styled Flutter app that brings back the feeling of tuning in to an old telev | Dart | 1 |
 
 More on my [repositories tab](https://github.com/mzainulabideendev?tab=repositories).
 

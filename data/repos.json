@@ -24,15 +24,15 @@
     "desc": "🔥 GitHub Streak Card – Track your coding journey in style! A powerful tool to showcase your GitHub streaks, contributio"
   },
   {
+    "name": "Retro-TV",
+    "stars": 1,
+    "lang": "JavaScript",
+    "desc": "Watch Classic Television — a nostalgic, CRT-styled Flutter app that brings back the feeling of tuning in to an old telev"
+  },
+  {
     "name": "Querly",
     "stars": 1,
     "lang": "Python",
     "desc": "Querly is a universal database query language designed to simplify database interactions. It aims to provide a unified s"
-  },
-  {
-    "name": "Retro-TV",
-    "stars": 1,
-    "lang": "Dart",
-    "desc": "Watch Classic Television — a nostalgic, CRT-styled Flutter app that brings back the feeling of tuning in to an old telev"
   }
 ]
