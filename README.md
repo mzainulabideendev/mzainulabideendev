@@ -15,7 +15,7 @@
 
 | Project | What it does | Language | Stars |
 | --- | --- | --- | --- |
-| [**Aegis-Crypt**](https://github.com/mzainulabideendev/Aegis-Crypt) | AegisCrypt — An open-source universal encryption platform for protecting files, folders, messages, databases, and applic | Rust | 53 |
+| [**Aegis-Crypt**](https://github.com/mzainulabideendev/Aegis-Crypt) | AegisCrypt — An open-source universal encryption platform for protecting files, folders, messages, databases, and applic | Rust | 54 |
 | [**Universal-AI-Prompt-Engineer**](https://github.com/mzainulabideendev/Universal-AI-Prompt-Engineer) | Turn rough prompts into professional, review-ready instructions for AI coding agents — without leaving VS Code. | TypeScript | 52 |
 | [**Universal-AI-Game-Studio**](https://github.com/mzainulabideendev/Universal-AI-Game-Studio) | Universal AI Game Studio helps an AI coding agent work like a small game team: understand a game's requirements, inspect | Python | 45 |
 | [**GitHub-Streak-Card**](https://github.com/mzainulabideendev/GitHub-Streak-Card) | 🔥 GitHub Streak Card – Track your coding journey in style! A powerful tool to showcase your GitHub streaks, contributio | TypeScript | 22 |
